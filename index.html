@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Listening - Mobile Phone Order Form (Scoring)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2, h3 {
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        .blank-cell {
+            position: relative;
+        }
+        .blank-cell select {
+            width: 95%;
+            padding: 4px;
+            border: 1px solid #007bff;
+            border-radius: 3px;
+            background-color: #e6f0ff;
+        }
+        .note {
+            margin: 15px 0;
+            padding: 10px;
+            border-left: 5px solid #ffc107;
+            background-color: #fffbe6;
+        }
+        .example {
+            background-color: #eafaea;
+        }
+        .question-header {
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            border-radius: 4px 4px 0 0;
+            margin-top: 20px;
+        }
+        #score-display {
+            margin-top: 20px;
+            padding: 15px;
+            border: 2px solid #28a745;
+            border-radius: 5px;
+            background-color: #e2f0e7;
+            font-weight: bold;
+            font-size: 1.1em;
+            display: none; /* Initially hidden */
+        }
+        .submit-btn {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 15px;
+        }
+        .submit-btn:hover {
+            background-color: #1e7e34;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>IELTS Listening Task: Complete the Table and Form</h2>
+
+    <div class="note">
+        **Goal:** Select the *most likely type of information* you expect to hear for each blank (1-10).
+    </div>
+
+    <h3>Mobile Phone Comparison Table (Questions 1-7)</h3>
+    <form id="quiz-form">
+        <table>
+            <thead>
+                <tr>
+                    <th>Mobile Phone Model</th>
+                    <th>Pricing</th>
+                    <th>Appearance</th>
+                    <th>Camera Features/Battery Power</th>
+                    <th>Extra Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="example">
+                    <td>Example: Apple iPhone 7S 32GB</td>
+                    <td>£22.50 on a fixed 24-month contract</td>
+                    <td>Very sleek weighing only 140 grammes</td>
+                    <td>8-megapixel camera Battery lasts for 8 hours talk time, and Standby, 200 hours</td>
+                    <td>Special features include a voice-activated service in addition to a GPS</td>
+                </tr>
+
+                <tr>
+                    <td>Apple iPhone 7S 32GB</td>
+                    <td class="blank-cell">
+                        <label for="q1">£</label>
+                        <select id="q1" name="q1">
+                            <option value="">Select Type for Blank 1</option>
+                            <option value="Price">Price (Number)</option>
+                            <option value="Noun">Noun</option>
+                            <option value="Adjective">Adjective</option>
+                            <option value="Number">General Number</option>
+                        </select>
+                    </td>
+                    <td class="blank-cell">
+                        Very
+                        <select id="q2" name="q2">
+                            <option value="">Select Type for Blank 2</option>
+                            <option value="Price">Price</option>
+                            <option value="Noun">Noun</option>
+                            <option value="Adjective">Adjective (Appearance)</option>
+                            <option value="Number">Number</option>
+                        </select>
+                        weighing only 140 grammes
+                    </td>
+                    <td>8-megapixel camera Battery lasts for 8 hours talk time, and Standby, 200 hours</td>
+                    <td class="blank-cell">
+                        Special features include a
+                        <select id="q3" name="q3">
+                            <option value="">Select Type for Blank 3</option>
+                            <option value="Noun">Noun</option>
+                            <option value="Adjective">Adjective</option>
+                            <option value="Service">Service Type (e.g., voice-activated)</option>
+                        </select>
+                        service in addition to a GPS
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>LG G8</td>
+                    <td>£40 monthly for a fixed 24-month contract</td>
+                    <td class="blank-cell">
+                        <select id="q4" name="q4">
+                            <option value="">Select Type for Blank 4</option>
+                            <option value="Comparative">Comparative Adjective/Phrase</option>
+                            <option value="Noun">Noun</option>
+                            <option value="Number">Number</option>
+                        </select>
+                        than the iPhone, weighing 149 grammes
+                    </td>
+                    <td class="blank-cell">
+                        13-megapixel camera Talk time 19 hours, and standby time
+                        <select id="q5" name="q5">
+                            <option value="">Select Type for Blank 5</option>
+                            <option value="TimeNumber">Hours (Number)</option>
+                            <option value="TimeWord">Time Unit (Word)</option>
+                            <option value="Number">General Number</option>
+                        </select>
+                        hours
+                    </td>
+                    <td>Quad HD screen that is four times the pixel count of a normal HD screen</td>
+                </tr>
+
+                <tr>
+                    <td class="blank-cell">
+                        <select id="q6" name="q6">
+                            <option value="">Select Type for Blank 6</option>
+                            <option value="Name">Model Name/Brand</option>
+                            <option value="Noun">Noun</option>
+                            <option value="Brand">Brand</option>
+                        </select>
+                    </td>
+                    <td>£20 for Handset Pay-as-you-go contract</td>
+                    <td>Surprisingly light, at 131 grammes</td>
+                    <td class="blank-cell">
+                        Camera lacks
+                        <select id="q7" name="q7">
+                            <option value="">Select Type for Blank 7</option>
+                            <option value="NounFeature">Noun (Feature)</option>
+                            <option value="Adjective">Adjective</option>
+                            <option value="Number">Number</option>
+                        </select>
+                        <br>
+                        Talk time: 2.5 hours<br>
+                        Standby time: 75 hours
+                    </td>
+                    <td>Flip top phone Hard keys - not touch screen</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="question-header">
+            Questions 8-10: Complete the Customer Order Form
+        </div>
+        <h3>CUSTOMER ORDER FORM</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Model on order</th>
+                    <th>Date due in store</th>
+                    <th>Customer name</th>
+                    <th>Contact number</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Apple iPhone 7S 32GB</td>
+                    <td class="blank-cell">
+                        <select id="q8" name="q8">
+                            <option value="">Select Type for Blank 8</option>
+                            <option value="Date">Date/Day</option>
+                            <option value="Month">Month</option>
+                            <option value="Number">Number</option>
+                        </select>
+                        <br> - April 8th
+                    </td>
+                    <td class="blank-cell">
+                        <select id="q9" name="q9">
+                            <option value="">Select Type for Blank 9</option>
+                            <option value="Name">Full Name</option>
+                            <option value="Title">Title</option>
+                            <option value="Surname">Surname</option>
+                        </select>
+                    </td>
+                    <td class="blank-cell">
+                        <select id="q10" name="q10">
+                            <option value="">Select Type for Blank 10</option>
+                            <option value="Number">General Number</option>
+                            <option value="PhoneNumber">Phone Number</option>
+                            <option value="Code">Code</option>
+                        </select>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <button type="submit" class="submit-btn">Submit and Check Score</button>
+    </form>
+
+    <div id="score-display"></div>
+
+</div>
+
+<script>
+    // Correct Answers for the Type of Word Expected in the Blank (Based on the audio transcript)
+    const correctAnswers = {
+        q1: 'Price',        // £22.50
+        q2: 'Adjective',     // sleek
+        q3: 'Service',       // voice-activated
+        q4: 'Comparative',   // slightly heavier
+        q5: 'TimeNumber',    // 565
+        q6: 'Name',          // Samsung DM S410
+        q7: 'NounFeature',   // flash
+        q8: 'Date',          // April 8th (Date/Day)
+        q9: 'Name',          // Janet Johnson (Full Name)
+        q10: 'PhoneNumber'  // 0799 6783058378
+    };
+
+    document.getElementById('quiz-form').addEventListener('submit', function(event) {
+        event.preventDefault(); // Stop the form from submitting normally
+
+        let score = 0;
+        const totalQuestions = Object.keys(correctAnswers).length;
+        const results = [];
+
+        // Check each question
+        for (const q in correctAnswers) {
+            const studentAnswer = document.getElementById(q).value;
+            const correctType = correctAnswers[q];
+
+            // Simple check: does the student's selected type match the correct type?
+            if (studentAnswer === correctType) {
+                score++;
+                results.push(`Question ${q.substring(1)}: ✅ Correct! (Expected: ${correctType})`);
+            } else {
+                results.push(`Question ${q.substring(1)}: ❌ Incorrect. (Expected: ${correctType}, Your selection: ${studentAnswer || 'Not selected'})`);
+            }
+        }
+
+        // Display the score and detailed results
+        const scoreDisplay = document.getElementById('score-display');
+        scoreDisplay.style.display = 'block';
+        scoreDisplay.innerHTML = `
+            <h3>Quiz Results</h3>
+            <p>You got **${score}** out of ${totalQuestions} correct!</p>
+            <p>Your score is **${(score / totalQuestions * 100).toFixed(0)}%**.</p>
+            <ul>
+                ${results.map(result => `<li>${result}</li>`).join('')}
+            </ul>
+        `;
+    });
+</script>
+</body>
+</html>
